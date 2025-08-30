@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Food - Zomato Clone</title>
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f8f8f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: #e23744;
+      /* Zomato red */
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    header .logo img {
+      width: 120px;
+      margin-bottom: 10px;
+    }
+
+    /* Food Menu Grid */
+    .food-menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+
+    /* Food Item Card */
+    .food-item {
+      background: #fff;
+      padding: 15px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .food-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .food-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    .food-item h3 {
+      margin: 10px 0 5px;
+      color: #222;
+    }
+
+    .food-item p {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    /* Order Button */
+    .order-btn {
+      background: #e23744;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .order-btn:hover {
+      background: #c71f31;
+    }
+
+    /* Cart Section */
+    #cart {
+      position: fixed;
+      right: 20px;
+      top: 100px;
+      width: 280px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    #cart h2 {
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: #e23744;
+      text-align: center;
+    }
+
+    #cart ul {
+      list-style: none;
+      max-height: 200px;
+      overflow-y: auto;
+      margin-bottom: 15px;
+      padding: 0;
+    }
+
+    #cart ul li {
+      padding: 8px;
+      background: #f8f8f8;
+      margin-bottom: 6px;
+      border-radius: 8px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    /* Checkout Button */
+    .checkout-btn {
+      background: #28a745;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      width: 100%;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .checkout-btn:hover {
+      background: #218838;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <a href="index.html"><img src="img/Zomato2.png" alt="Zomato Logo"></a>
+    </div>
+    <h1>Order Your Favorite Food</h1>
+  </header>
+
+  <main>
+    <section class="food-menu">
+      <div class="food-item">
+        <img src="img/pizz.jpg" alt="Delicious Pizza">
+        <h3>Cheese Pizza</h3>
+        <h4>price:180</h4>
+        <p>Hot and cheesy pizza with fresh toppings.</p>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+
+      <div class="food-item">
+        <img src="img/OIP.webp" alt="Tasty Burger">
+        <h3>Veg Burger</h3>
+         <h4>price:120</h4>
+        <p>Loaded veggie burger with fries and dips.</p>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+
+      <div class="food-item">
+        <img src="img/OIP (1).webp" alt="Biryani">
+        <h3>Chicken Biryani</h3>
+         <h4>price:200</h4>
+        <p>Flavorful rice with tender chicken and spices.</p>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+
+      <div class="food-item">
+        <img src="img/OIP (2).webp" alt="Biryani">
+        <h3>Chicken Burger</h3>
+         <h4>price:190</h4>
+        <p>Loaded chicken burger with fries and dips.</p>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+
+      <div class="food-item">
+        <img src="img/OIP (3).webp" alt="Biryani">
+        <h3>Veg Biryani</h3>
+         <h4>price:160</h4>
+        <p>Flavorful rice with tender veggie and spices.</p>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+
+      <div class="food-item">
+        <img src="img/OIP (4).webp" alt="Biryani">
+        <h3>Butter Chicken</h3>
+         <h4>price:240</h4>
+        <p>Flavorful chicken with tender chicken and spices.</p>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+
+      <div class="food-item">
+        <img src="img/mutton.jpg" alt="Mutton Thali">
+        <h3>Kolhapuri Mutton Thali</h3>
+         <h4>price:180</h4>
+        <p>A Kolhapuri Mutton Thali is a platter of traditional Maharashtrian dishes centered around mutton.</p>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+
+      <div class="food-item">
+        <img src="img/lolipop.jpg" alt="Chicken Lollipop">
+        <h3>Chicken Lollipop</h3>
+         <h4>price:100</h4>
+        <p>Flavorful chicken with tender chicken and spices.</p>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+
+      <div class="food-item">
+        <img src="img/Chicken-65-recipe.webp" alt="Chicken Kabab">
+        <h3>Chicken Kabab</h3>
+         <h4>price:220</h4>
+        <p>Flavorful chicken with tender chicken and spices.</p>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+
+      <div class="food-item">
+        <img src="img/nation.png" alt="Barbeque Nation">
+        <h3>Barbeque Nation</h3>
+         <h4>price:240</h4>
+        <p>Flavorful and spices.</p>
+        <button class="order-btn">Add to Cart</button>
+      </div>
+    </section>
+
+    <!-- Cart Section -->
+    <section id="cart" style="padding:20px;">
+      <h2>Your Cart</h2>
+      <ul id="cart-list"></ul>
+      <button id="checkout-btn" class="checkout-btn">Checkout</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Zomato Clone | All rights reserved</p>
+  </footer>
+
+  <script>
+    let cart = [];
+    const orderButtons = document.querySelectorAll(".order-btn");
+    const cartList = document.getElementById("cart-list");
+    const checkoutBtn = document.getElementById("checkout-btn");
+
+    // Add to cart when "Order Now" is clicked
+    orderButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        let foodName = btn.parentElement.querySelector("h3").innerText;
+        cart.push(foodName);
+
+        let li = document.createElement("li");
+        li.textContent = foodName;
+        cartList.appendChild(li);
+      });
+    });
+
+    // Checkout button click
+    checkoutBtn.addEventListener("click", () => {
+      if (cart.length === 0) {
+        alert("Your cart is empty! Please add some food.");
+      } else {
+        alert("Your Order:\n" + cart.join("\n") + "\n\nThank you for ordering!");
+        cart = []; // clear cart
+        cartList.innerHTML = "";
+
+        // Redirect to main page (index.html)
+        window.location.href = "index.html";
+      }
+    });
+  </script>
+</body>
+
+</html>
